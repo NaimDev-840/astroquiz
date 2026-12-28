@@ -10,7 +10,7 @@ body {
     margin: 0;
     text-align: center;
     background-color: #183B68;
-    outline: #183B68;
+    -webkit-text-stroke: 0.5vh #183B68;
     color: #FFFFFF;
     font-family: 'Montserrat', sans-serif;
     font-size: 1.8vh;
