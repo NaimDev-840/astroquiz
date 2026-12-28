@@ -67,14 +67,16 @@ a:active {
 
 #telescope {
     position: absolute;
+    z-index: -1;
     bottom: -25px;
     left: 0;
-    width: 400px;
+    width: 10vh;
 }
 
 #stars {
     position: absolute;
+    z-index: -1;
     top: 0px;
     right:  0;
-    width: 200px
+    width: 20vh
 }
