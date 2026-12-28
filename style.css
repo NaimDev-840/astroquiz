@@ -1,0 +1,80 @@
+body {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding-top: 5vh;
+    box-sizing: border-box;
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+    background-color: #183B68;
+    color: #FFFFFF;
+    font-family: 'Montserrat', sans-serif;
+}
+
+#start {
+    margin-top: 250px;
+    background-color: #183B68;
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 1.2rem;
+    font-weight: 700;
+    padding: 14px 32px;
+    border: 2px solid #FFFFFF;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#start:hover {
+    background-color: #FFFFFF;
+    color: #183B68;
+    transform: scale(1.05);
+}
+
+#start:active {
+    transform: scale(0.97);
+}
+
+footer {
+    margin-top: auto;
+    padding-bottom: 20px;
+}
+
+a {
+    display: inline-block;
+    background-color: #183B68;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 10px 24px;
+    border: 2px solid #FFFFFF;
+    border-radius: 30px;
+    transition: 0.2s;
+}
+
+a:hover {
+    background-color: #FFFFFF;
+    color: #183B68;
+    transform: scale(1.05);
+}
+
+a:active {
+    transform: scale(0.97);
+}
+
+#telescope {
+    position: absolute;
+    bottom: -25px;
+    left: 0;
+    width: 400px;
+}
+
+#stars {
+    position: absolute;
+    top: 0px;
+    right:  0;
+    width: 200px
+}
