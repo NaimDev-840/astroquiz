@@ -10,7 +10,6 @@ body {
     margin: 0;
     text-align: center;
     background-color: #183B68;
-    -webkit-text-stroke: 1vh #183B68;
     color: #FFFFFF;
     font-family: 'Montserrat', sans-serif;
     font-size: 1.8vh;
@@ -92,5 +91,12 @@ a:active {
     z-index: -1;
     top: 0;
     right: 0;
-    width: 20vh;
+    width: 20vmin;
+    opacity: 0.6;
+}
+
+@media (orientation: portrait) {
+    #stars {
+        display: none;
+    }
 }
