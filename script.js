@@ -4,8 +4,10 @@ const home = document.getElementById("home")
 const quiz = document.getElementById("quiz")
 
 const question = document.getElementById("question")
+const scoreDisplay = document.getElementById("score")
 
-let questionNumber = 0
+let current = 0
+let score = 0
 
 const answer0 = document.getElementById("answer0")
 const answer1 = document.getElementById("answer1")
@@ -77,10 +79,45 @@ const questions = [
 
 startButton.addEventListener("click", () => {
     home.hidden = true;
-    question.textContent = questions[0].text
-    quiz.hidden = false
+    quiz.hidden = false;
+    showQuestion()
 });
 
+answer0.addEventListener("click", () => checkAnswer(0));
+answer1.addEventListener("click", () => checkAnswer(1));
+answer2.addEventListener("click", () => checkAnswer(2));
+answer3.addEventListener("click", () => checkAnswer(3));
+
 function showQuestion() {
-    
+    const q = questions[current];
+
+    question.textContent = q.text;
+    answer0.textContent = q.answers[0];
+    answer1.textContent = q.answers[1];
+    answer2.textContent = q.answers[2];
+    answer3.textContent = q.answers[3];
+    scoreDisplay.textContent = `Score: ${score}`;
+}
+
+function checkAnswer(choice) {
+    const q = questions[current];
+
+    if (q.correct.includes(choice)) {
+        score ++
+    }
+    current ++
+    if (current < questions.length) {
+        showQuestion();
+    } else {
+        showEnd();
+}
+}
+
+function showEnd() {
+    question.textContent = `Finished! Your score: ${score} / ${questions.length}`;
+    answer0.hidden = true;
+    answer1.hidden = true;
+    answer2.hidden = true;
+    answer3.hidden = true;
+    scoreDisplay.hidden = true;
 }
