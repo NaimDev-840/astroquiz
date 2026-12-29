@@ -200,3 +200,9 @@ a:active {
         padding: 1rem;
     }
 }
+
+@media screen and (max-width: 600px) {
+    body {
+        background-color: red !important;
+    }
+}
