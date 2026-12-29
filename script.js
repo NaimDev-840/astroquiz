@@ -2,6 +2,7 @@ const startButton = document.getElementById("start")
 
 const home = document.getElementById("home")
 const quiz = document.getElementById("quiz")
+const back = document.getElementById("back")
 
 const question = document.getElementById("question")
 const scoreDisplay = document.getElementById("score")
@@ -80,7 +81,25 @@ const questions = [
 startButton.addEventListener("click", () => {
     home.hidden = true;
     quiz.hidden = false;
+    back.hidden = false;
+
     showQuestion()
+});
+
+back.addEventListener("click", () => {
+    home.hidden = false;
+    quiz.hidden = true;
+    back.hidden = true;
+
+    current = 0;
+    score = 0;
+
+    answer0.hidden = false;
+    answer1.hidden = false;
+    answer2.hidden = false;
+    answer3.hidden = false;
+    scoreDisplay.hidden = false;
+
 });
 
 answer0.addEventListener("click", () => checkAnswer(0));
