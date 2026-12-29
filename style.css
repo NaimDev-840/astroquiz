@@ -56,6 +56,12 @@ footer {
     padding-bottom: 2.2vh;
 }
 
+aside {
+    position: absolute;
+    top: 2vh;
+    left: 2vh;
+}
+
 a {
     display: inline-block;
     background-color: #183B68;
@@ -99,4 +105,22 @@ a:active {
     #stars {
         display: none;
     }
+}
+
+#question {
+    font-size: 4vh;
+}
+
+#score {
+    font-size: 2.5vh;
+}
+
+.answer {
+    zoom: 1.3;
+}
+
+#answers {
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    margin-top: 10vh;
 }

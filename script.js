@@ -17,7 +17,7 @@ const answer3 = document.getElementById("answer3")
 
 const questions = [
     {
-        text: "What is the temperature at the core of the sun?",
+        text: "What is the temperature at the core of the Sun?",
         answers: ["150,000°C", "1,500,000°C", "15,000,000°C", "150,000,000°C"],
         correct: [2]
     },
@@ -32,12 +32,12 @@ const questions = [
         correct: [2]
     },
     {
-        text: "To how much kilometers does a Astronomical Unit (distance between the earth and the sun) is equal to?",
+        text: "To how much kilometers does a Astronomical Unit (distance between the Earth and the Sun) is equal to?",
         answers: ["15,000,000 km", "150,000,000 km", "1,500,000,000 km", "15,000,000,000 km"],
         correct: [1]
     },
     {
-        text: "When earth was formed, how hot was its surface?",
+        text: "When Earth was formed, how hot was its surface?",
         answers: ["800°C", "1,000°C", "1,200°C", "1,400°C"],
         correct: [2]
     },
@@ -52,7 +52,7 @@ const questions = [
         correct: [3]
     },
     {
-        text: "How old is our sun?",
+        text: "How old is our Sun?",
         answers: ["2,600,000,000 years", "3,600,000,000 years", "4,600,000,000 years", "5,600,000,000 years"],
         correct: [2]
     },
@@ -72,7 +72,7 @@ const questions = [
         correct: [1]
     },
     {
-        text: "In what year did we first land on the Moon",
+        text: "In what year did we first land on the Moon?",
         answers: ["1959", "1969", "1979", "1989"],
         correct: [1]
     }
