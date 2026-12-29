@@ -27,12 +27,12 @@ button {
     background-color: #183B68;
     color: #FFFFFF;
     font-family: inherit;
-    font-size: 2.1vh;
+    font-size: clamp(14px, 2.1vh, 20px);
     font-weight: 700;
-    margin: 0.5vh;
-    padding: 1.5vh 3.5vh;
-    border: 0.2vh solid #FFFFFF;
-    border-radius: 3.3vh;
+    margin: 0.5rem;
+    padding: 1rem 1.5rem;
+    border: 2px solid #FFFFFF;
+    border-radius: 2rem;
     cursor: pointer;
     transition: 0.2s;
 }
@@ -121,6 +121,82 @@ a:active {
 
 #answers {
     display: grid;
-    grid-template-columns: 2fr 2fr;
-    margin-top: 10vh;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    width: 90%;
+    max-width: 700px;
+    margin: 5vh auto 0;
+}
+
+.answer {
+    zoom: 1;
+    min-height: 65px;
+    overflow-wrap: anywhere;
+}
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 12vh 1rem 1rem;
+        font-size: 16px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    #question {
+        font-size: 26px;
+        margin-bottom: 1rem;
+    }
+
+    #score {
+        font-size: 18px;
+    }
+
+    #answers {
+        grid-template-columns: 1fr;
+        width: 100%;
+        margin-top: 3vh;
+        gap: 0.5rem;
+    }
+
+    .answer {
+        width: 100%;
+        min-height: 55px;
+        font-size: 16px;
+        padding: 1rem;
+    }
+
+    #start {
+        margin-top: 15vh;
+    }
+
+    #telescope {
+        width: 35vw;
+        bottom: 0;
+    }
+
+    #stars {
+        display: none;
+    }
+
+    aside {
+        top: 1rem;
+        left: 1rem;
+    }
+
+    #back {
+        font-size: 14px;
+        padding: 0.7rem 1rem;
+    }
+
+    footer {
+        font-size: 12px;
+        padding: 1rem;
+    }
 }
