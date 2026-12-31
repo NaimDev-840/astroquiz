@@ -1,4 +1,21 @@
-This is a quiz about astronomy for Hack Club voyage.
-It is website with 11 questions about astronomy. Just go to https://naimdev-840.github.io/astroquiz/ to try it. I made it in CSS, HTML, and JavaScript, using VSCode, and AI (claude.ai) was used to show me how to do certain things without doing them, and GitCopilot helped me adapt to mobile. There are 11 questions
-<img width="1911" height="1071" alt="Screenshot 2026-12-29 154200" src="https://github.com/user-attachments/assets/641511f3-53ce-4b45-ab3d-5ef6cf3f254d" />
+ASTROQUIZ
 
+ASTROQUIZ is a simple astronomy quiz, mainly focused on the Solar System.
+
+This is a quiz website featuring questions about the Solar System. For each question, you must choose the correct answer from 4 possible options. There are 12 questions, with only 1 correct answer per question.
+
+![Screenshot](Screenshot_20261231-124519.png)
+
+Website
+
+You only need a web browser to access ASTROQUIZ:
+
+https://naimdev-840.github.io/astroquiz/
+
+Support
+
+If you encounter any problems, contact @naim-tanche on Hack Club Slack.
+
+License
+
+This project is licensed under the MIT License. See the "LICENSE" (LICENSE) file for details.
